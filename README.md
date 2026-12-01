@@ -1,6 +1,9 @@
 Este projeto trabalha com detecção de fraudes em cartão de crédito 💳.
+
 99,83% são transações normais e 0,17% são transações fraudulentas.
+
 O problema é que um modelo poderia classificar praticamente tudo como normal e ainda conseguir uma acurácia de aproximadamente 99,83%.
+
 Primeira parte do notebook: Preparação do dados
 
 Carregou a base de transações.
@@ -19,7 +22,7 @@ Com Regressão logística + Undersampling:
 - Precisão: 0,03
 - Recall: 0,90
 - F1-Score: 0,05
-- 
+  
 Com Random Forest:
 - Precisão: 0,97
 - Recall: 0,71
